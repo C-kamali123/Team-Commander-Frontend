@@ -1,0 +1,32 @@
+package com.simats.team;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.LinearLayout;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MemberNotificationsActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        
+        // Hide ActionBar
+        if (getSupportActionBar() != null) {
+            getSupportActionBar().hide();
+        }
+        
+        setContentView(R.layout.activity_member_notifications);
+
+        // Back button functionality
+        LinearLayout llBack = findViewById(R.id.llBack);
+        if (llBack != null) {
+            llBack.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    finish();
+                }
+            });
+        }
+    }
+}

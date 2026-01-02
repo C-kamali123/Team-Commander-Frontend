@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.simats.team">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Team"
+        tools:targetApi="31">
+
+        <!-- 1. Splash / Launcher -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. Welcome -->
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 3. Select Role -->
+        <activity
+            android:name=".SelectRoleActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 4. Admin Login -->
+        <activity
+            android:name=".AdminLoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 5. Admin Register -->
+        <activity
+            android:name=".AdminRegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 6. Admin Dashboard -->
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 7. Team Members List -->
+        <activity
+            android:name=".TeamMembersActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 8. Add Team Member (Member Register) -->
+        <activity
+            android:name=".MemberRegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 9. All Tasks -->
+        <activity
+            android:name=".AllTasksActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 10. Create Task -->
+        <activity
+            android:name=".CreateTaskActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 11. Events -->
+        <activity
+            android:name=".EventsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 12. Create Event -->
+        <activity
+            android:name=".CreateEventActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 13. Daily Status Summary -->
+        <activity
+            android:name=".DailyStatusActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 14. Pending Work (Dashboard) -->
+        <activity
+            android:name=".PendingWorkActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 15. Pending Tasks (Filter) -->
+        <activity
+            android:name=".PendingTasksActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 16. Completed Tasks -->
+        <activity
+            android:name=".CompletedTasksActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 17. Overdue Tasks -->
+        <activity
+            android:name=".OverdueTasksActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 18. Notifications History (Admin) -->
+        <activity
+            android:name=".NotificationsSentActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 19. User Profile -->
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 20. Reports & History -->
+        <activity
+            android:name=".ReportsHistoryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 21. Team Member Login -->
+        <activity
+            android:name=".MemberLoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 22. Member Dashboard -->
+        <activity
+            android:name=".MemberDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 23. Member Notifications -->
+        <activity
+            android:name=".MemberNotificationsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 24. Member Tasks -->
+        <activity
+            android:name=".MemberTasksActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 25. Member Pending Tasks -->
+        <activity
+            android:name=".MemberPendingTasksActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 26. Member Completed Tasks -->
+        <activity
+            android:name=".MemberCompletedTasksActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 27. Member Events -->
+        <activity
+            android:name=".MemberEventsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 28. Member Daily Status Report -->
+        <activity
+            android:name=".MemberDailyReportActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+        <!-- 29. Member Messages & Alerts -->
+        <activity
+            android:name=".MessagesAlertsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Team.NoActionBar" />
+
+    </application>
+
+</manifest>
